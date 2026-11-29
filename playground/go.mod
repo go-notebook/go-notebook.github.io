@@ -2,7 +2,7 @@ module github.com/go-notebook/go-notebook.github.io/playground
 
 go 1.27.4
 
-require github.com/go-notebook/playground v0.25.0
+require github.com/go-notebook/playground v0.25.2
 
 require (
 	filippo.io/age v1.3.2 // indirect
@@ -318,13 +318,13 @@ require (
 	github.com/go-webauthn/webauthn v0.18.2 // indirect
 	github.com/go-webauthn/x v0.3.1 // indirect
 	github.com/go-widgets/mvvm v0.15.0 // indirect
-	github.com/go-widgets/painter v0.17.0 // indirect
+	github.com/go-widgets/painter v0.17.1 // indirect
 	github.com/go-widgets/textinput v0.1.1 // indirect
 	github.com/go-widgets/toolkit v0.375.0 // indirect
 	github.com/go-widgets/toolkit/rougelex v0.2.0 // indirect
 	github.com/go-widgets/tui v0.61.0 // indirect
 	github.com/go-widgets/vcs v0.1.0 // indirect
-	github.com/go-widgets/webcanvas v0.14.3 // indirect
+	github.com/go-widgets/webcanvas v0.17.1 // indirect
 	github.com/go-widgets/window v0.93.0 // indirect
 	github.com/go-xslt/xslt v0.1.0 // indirect
 	github.com/go-zookeeper/zk v1.0.4 // indirect
