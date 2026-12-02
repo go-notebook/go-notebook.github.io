@@ -4,16 +4,16 @@ go 1.27.4
 
 tool github.com/go-notebook/notebook/cmd/notebook
 
-require github.com/go-ndarray/ndarray v0.46.0
+require github.com/go-ndarray/ndarray v0.47.0
 
 require (
 	github.com/andybalholm/brotli v1.2.7 // indirect
-	github.com/go-blas/blas v0.4.0 // indirect
+	github.com/go-blas/blas v0.5.0 // indirect
 	github.com/go-embedded-c/c v0.2.1 // indirect
 	github.com/go-embedded-fortran/fortran v0.30.0 // indirect
-	github.com/go-embedded-julia/julia v0.25.0 // indirect
+	github.com/go-embedded-julia/julia v0.28.0 // indirect
 	github.com/go-embedded-r/r v0.22.0 // indirect
-	github.com/go-notebook/notebook v0.24.0 // indirect
+	github.com/go-notebook/notebook v0.27.0 // indirect
 	github.com/go-opentype/opentype v0.16.1 // indirect
 	github.com/go-regexp/engine v0.4.2 // indirect
 	github.com/go-rouge/rouge v0.9.0 // indirect
@@ -21,7 +21,7 @@ require (
 	github.com/go-ruby-parser/parser v0.14.0 // indirect
 	github.com/go-ruby-regexp/regexp v0.2.1 // indirect
 	github.com/go-ruby-reline/reline v0.1.0 // indirect
-	github.com/go-simd/floats v0.26.0 // indirect
+	github.com/go-simd/floats v0.42.0 // indirect
 	github.com/go-tex/math v0.50.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
